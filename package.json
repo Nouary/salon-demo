@@ -1,0 +1,1 @@
+{"name":"salon-demo","private":true,"scripts":{"dev":"next dev","build":"next build"},"dependencies":{"@fontsource-variable/cormorant":"^5.3.1","@fontsource-variable/jost":"^5.3.1","next":"^16.5.1","react":"^19.3.1","react-dom":"^19.3.1"}}
